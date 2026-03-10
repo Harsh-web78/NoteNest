@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "174878328970",
+    "project_id": "notenest-1f510",
+    "storage_bucket": "notenest-1f510.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:174878328970:android:4b250460fde60d41f0c573",
+        "android_client_info": {
+          "package_name": "com.notenest.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "174878328970-qp7rqs572g0n6km3vn2mnj0cnaac6jpg.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.notenest.app",
+            "certificate_hash": "6a9605f1310eb5106dd04ffdb33d8fab6ec791a5"
+          }
+        },
+        {
+          "client_id": "174878328970-7tf4vffbfi3tajdcvl9vpv8eidnr0dso.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBgEEvokLQt1AnkVS0u2eQEadQZZfNci-s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "174878328970-7tf4vffbfi3tajdcvl9vpv8eidnr0dso.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
